@@ -51,6 +51,18 @@ This file lists evidence. Scoring signals on the four tests belongs in context/i
 - Business orders went through to a priced checkout at a Westlands, Nairobi address on 2026-12-20 while Residential is waitlisted in eight counties. Sources: sources/starlink-ke-business-checkout-2026-12-20.md ; https://www.businessdailyafrica.com/bd/corporate/companies/starlink-sales-freeze-enters-fourth-month-in-kenya-5621678 [Fetched]
 - INFERRED signal: urban businesses blocked from Residential may be steered to Business plans.
 
+## Signal data sources checked (web search, 20 Dec 2026)
+
+| Source | What it holds | Access | URL |
+|---|---|---|---|
+| Public Procurement Information Portal (PPIP), run by PPRA | National and county tenders; search by entity, category, county; no registration to browse. Aggregator counts: 15,287 notices in 12 months to 30 Nov 2026 (Business Radar) vs "over 20,000 tenders published annually" (another aggregator); not verified on the portal | Public web | https://tenders.go.ke ; via https://openopps.com/sources/kenya-ppip/ [Snippet] |
+| ICT Authority open tenders | ICTA tenders incl. Digital Superhighway | Public web | https://icta.go.ke/open-tenders [Snippet] |
+| Kenya Gazette (Kenya Law) | Appointments, incl. county Chief Officer nominees (e.g. 12 June 2026 issue); mining licence applications | Public PDFs by date and issue | https://new.kenyalaw.org (officialGazette paths) [Snippet] |
+| Mining Cadastre Portal | Public map of licences, applications and dealings; no login | Public web map | https://portal.miningcadastre.go.ke [Snippet] |
+| SASRA register | 176 SACCOs licensed for deposit-taking in 2026 (Gazette notice, January 2026), e.g. Mwalimu National, Stima, Kenya Police, Harambee, Unaitas, Safaricom Sacco | Public list | https://kenyanwallstreet.com/176-saccos-cleared-by-sasra-for-deposit-taking-in-2026 [Snippet] |
+| BrighterMonday job listings | Kenyan ICT roles, e.g. Kirinyaga County Public Service Board (10 ICT Officers), Assistant ICT Officer at Sunset Hotel, ICT Officer at SHOFCO Sacco, ICT & Data Officer at Tenwek Hospital, KMTC ICT Officer | Public web | https://www.brightermonday.co.ke/listings/ict-officer [Snippet] |
+| Outage trackers | Live crowd-reported outages for Safaricom, Zuku, Starlink | Public web | https://www.down.co.ke/status/safaricom ; https://outageke.co.ke/internet [Snippet] |
+
 ## Not found (asked for, no public evidence yet)
 - Hiring signals at target accounts (Kenyan companies hiring IT or network roles for remote sites): Not found. Needs job-board research (BrighterMonday; LinkedIn by hand).
 - Kenyan Starlink reseller job postings: Not found (see hiring.md).
