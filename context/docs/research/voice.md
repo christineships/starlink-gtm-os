@@ -61,7 +61,15 @@ Source: https://www.starlink.com/ke/business/service-plans [Fetched via crawl4ai
 - "In partnership with Airtel Africa, Starlink Direct to Cell will connect more than 170 million people in Africa" (attributed to SpaceX/Starlink, no named person, December 2025). Source: https://www.businessdailyafrica.com/bd/corporate/technology/kenya-covered-in-starlink-airtel-deal-on-direct-to-cell-service-5300654 [Fetched]
 - "The service will begin by delivering data that enables voice, video and messaging," and "will advance to providing high-speed broadband service to smartphones with 20x improved data speeds." (same attribution). Source: same [Fetched]
 
-## Recurring words and phrases (from the quotes above)
+## Market voice: how Kenyan buyers and observers talk (verified 20 Dec 2026)
+
+Full table with speakers and context in customers.md. Words they use:
+- Reliability and continuity: "seamless, high-speed connectivity", "faster and more reliable access" (Tiras Njoroge, Nairobi County); "The backup network is vital" (Denis Mwai). Source: https://nairobi.go.ke/nairobi-county-establishes-starlink-backup-for-uninterrupted-customer-service/
+- Reach: "connecting facilities", "quality medical support closer to home" (Gov. Kang'ata); "literally a lifeline for rural communities" (Joseph Kibwott, Paratus). Source: https://paratus.africa/blog/muranga-county-expands-healthcare-access-with-paratus-essential-access-powered-by-starlink/
+- Price and value scepticism: "emotional purchase", "the worst option" (Chris Orwa); "still more than what I currently pay" (Moses Kemibaro); "why would you bother with Starlink?" (Emmanuel Chenze). Sources: https://techcentral.co.za/people-moved-on-starlink-falters-kenya/268149/ ; https://techcabal.com/2023/07/19/starlink-arrives-in-kenya/
+- Compliance pain: "We can't generate invoices from last week" (eTIMS user). Source: https://www.kenyans.co.ke/news/125626-kra-acknowledges-etims-portal-disruptions-affecting-users
+
+## Recurring words and phrases (from Starlink's quotes above)
 
 "Reliable high-speed internet", "resilient"/"resilience", "remote", "harsh ... environments", "built for", "Network priority", "independent of terrestrial outages", "across sites", "backup your network", "monthly contracts", "in minutes", "clear view of the sky", "low-latency", "people, businesses, and organizations".
 

@@ -1,10 +1,10 @@
 # Starlink Kenya GTM Context OS
 
 ## Company
-TO FILL IN after research (one line, with a cited source).
+Starlink, a division of SpaceX, sells satellite internet kits and Business plans (KES 4,200 to 34,600/month) to Kenyan businesses since July 2023, direct online and through authorised resellers (source: context/docs/research/company.md).
 
 ## How this folder works
-- context/icp: ideal customer profiles and segments. Read before targeting or writing for any audience.
+- context/icp: icp.md (five-layer ICP, not-a-fit list) and personas.md (champion, economic buyer, influencer). Read before targeting or writing for any audience.
 - context/positioning: positioning, value props, competitor framing. Read before any messaging or campaign work.
 - context/messaging: approved messages, tone, proof points. Read before drafting any copy.
 - context/brand-kit: logos, colors, fonts, style notes. Read before producing anything visual.

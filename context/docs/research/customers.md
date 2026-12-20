@@ -5,6 +5,43 @@ Key: **[Fetched]** page read; **[Snippet]** search snippet only; **INFERRED** my
 
 Headline: no Starlink-published Kenyan case study or named customer testimonial was found. Named Kenyan deployments below come from news coverage of programmes, or from reseller marketing that is not verifiable.
 
+## Kenyan public voice of customer (verified 20 Dec 2026)
+
+Method: pages scraped with crawl4ai on 20 Dec 2026 and quotes copied verbatim. Reddit (r/Kenya, r/Starlink) returned HTTP 403 to automated requests and its terms restrict scraping, so no Reddit quotes are included. A search of KenyaTalk returned no Starlink threads. Role labels are as given by the source.
+
+### Buyers and users of Starlink in Kenya
+
+| Speaker (as described by source) | Quote (verbatim) | Source, date |
+|---|---|---|
+| Tiras Njoroge, Chief Officer, ICT Infrastructure, Nairobi City County | "We are excited to announce the integration of Starlink satellite technology into our Customer Service Centre, aimed at enhancing and improving service delivery to the residents of Nairobi. This upgrade will provide seamless, high-speed connectivity, allowing for faster and more reliable access to the Nairobi Pay system," | https://nairobi.go.ke/nairobi-county-establishes-starlink-backup-for-uninterrupted-customer-service/ (Sept 2024; county site) |
+| Denis Mwai, Operations Manager, Reisenseo Limited (the county's implementation partner, INFERRED from context) | "The backup network is vital in ensuring the continuous digitization of records and providing a solid foundation for expanding ICT services," | same |
+| Governor Dr. Irungu Kang'ata, Murang'a County (170 public health facilities on Starlink via Paratus) | "This programme is improving access to healthcare by connecting facilities, empowering healthcare workers and ensuring communities can receive quality medical support closer to home. It is a major step forward in strengthening healthcare delivery across Murang'a." | https://paratus.africa/blog/muranga-county-expands-healthcare-access-with-paratus-essential-access-powered-by-starlink/ (28 May 2026; reseller blog) |
+| Chris Orwa, Nairobi-based data analyst, bought Starlink after the 2024 shutdown | "People made an emotional purchase," ... "If they had sat down and compared it with other options, it would have been the worst option." Also reported: monthly cost "reached around KSh15 000"; online support "was not enough" for a complaint about speeds "around 10Mbit/s" (reported speech). | https://techcentral.co.za/people-moved-on-starlink-falters-kenya/268149/ (Bloomberg, 7 Aug 2025) |
+| Paul Akwabi, founder, Tech Kidz Africa (digital education nonprofit) | Reported speech, not verbatim: Starlink "allowed his organisation to expand into previously unconnected schools in Kenya", reach grew "from 30 000 students to over 160 000"; "Performance in rural areas regularly exceeds 200Mbit/s". | same |
+| Moses Kemibaro, technology analyst, early Starlink user | "Buying the Starlink terminal will set you back a total of KES 89,000, which includes a shipping fee of KES 3,100. At the same time, the monthly subscription would be KES 6,500, which doesn't seem ridiculously priced but is still more than what I currently pay for my home Internet service." | https://techcabal.com/2023/07/19/starlink-arrives-in-kenya/ (19 Jul 2023) |
+| Emmanuel Chenze, tech blogger and ICT consultant | "If you're in any major town in Kenya, why would you bother with Starlink? Chances are, local ISPs very well serve your area, and there's very good fibre connectivity where you are." | same |
+
+### Kenyan businesses on outages and eTIMS disruption
+
+| Speaker | Quote (verbatim) | Source, date |
+|---|---|---|
+| Unnamed eTIMS user (quoted by Kenyans.co.ke) | "So KRA decided invoices will not be created any longer from their platform. We can't generate invoices from last week," | https://www.kenyans.co.ke/news/125626-kra-acknowledges-etims-portal-disruptions-affecting-users (27 Jul 2026) |
+| Unnamed eTIMS user | "The eTIMS system is still unavailable. How soon do we expect it to be restored?" | same |
+| Willis Otieno, lawyer (statement on X) | "KRA's eTIMS system has remained offline well beyond its scheduled maintenance, leaving businesses unable to generate electronic tax invoices and increasing the risk of transaction record mismatches," and "A system outage should never become a taxpayer's liability," | https://peopledaily.digital/news/willis-otieno-slams-kra-as-prolonged-etims-outage-leaves-businesses-in-limbo (25 Jul 2026) |
+| Peter Ndegwa, CEO, Safaricom (on the June 2024 outage) | "I sincerely apologise for the network outage that started on 25 June. This outage was caused by reduced bandwidth on some cables that carry internet traffic. This affected not only Safaricom but the entire industry." | https://cioafrica.co/kenyas-internet-outage-saga-as-seen-on-x/ |
+
+Context: the July 2026 eTIMS outage was a KRA platform failure, not a connectivity failure; a second internet link does not fix it. KRA had 750,915 taxpayers on eTIMS at 30 June 2026. Source: https://www.businessdailyafrica.com/bd/economy/outage-on-kra-s-etims-systems-5536700 [Fetched]
+
+### Channel and industry voices
+
+| Speaker | Quote (verbatim) | Source, date |
+|---|---|---|
+| Joseph Kibwott, MD, Paratus Kenya (authorised reseller) | "Paratus Essential Access is designed to support the institutions that communities depend on every day. This project demonstrates how connectivity can help transform healthcare access and improve service delivery in underserved areas. It is literally a lifeline for rural communities." | https://paratus.africa/blog/muranga-county-expands-healthcare-access-with-paratus-essential-access-powered-by-starlink/ (28 May 2026) |
+| Ben Roberts, former CEO of Liquid Intelligent Technologies' Kenya office | If Starlink focuses more on rural customers, "they're certainly going to get more numbers" | https://techcentral.co.za/people-moved-on-starlink-falters-kenya/268149/ (7 Aug 2025) |
+| Moses Kemibaro | Other ISPs have "made interventions to make their services more appealing" (reported) | same |
+
+Gap: no verbatim public quote found from a named Kenyan private-sector business owner about switching to Starlink Business.
+
 ## Testimonials on Starlink's Kenya business page (not Kenyan customers)
 
 Starlink's Kenya fixed-site page shows three testimonials. None is from Kenya. Source: https://www.starlink.com/ke/business/fixed-site [Fetched via crawl4ai, 2026-12-20; verbatim copy in sources/starlink-ke-business-fixed-site.md]
@@ -59,5 +96,5 @@ Education (schools, university), healthcare (hospitals, rural clinics), hospital
 
 ## Gaps
 - Starlink-published Kenyan case studies: Not found.
-- Named Kenyan enterprise customer with an on-record quote from its own staff: Not found.
+- Named Kenyan public-sector customers with on-record quotes: found (Nairobi City County, Murang'a County; see Kenyan public voice of customer). Named Kenyan private-sector business with an on-record quote: Not found.
 - Customer counts by industry or business plan in Kenya: Not found.
