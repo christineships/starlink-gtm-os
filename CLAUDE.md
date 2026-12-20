@@ -13,7 +13,7 @@ Starlink, a division of SpaceX, sells satellite internet kits and Business plans
 - knowledge-base/playbooks: repeatable how-to processes. Read before running a recurring task.
 - knowledge-base/learnings: what worked and what did not. Read before planning new experiments.
 - meetings: notes and decisions from meetings. Read when picking up prior conversations.
-- output/campaigns: drafts and finished campaign assets. Write deliverables here.
+- output/campaigns: ict-hire-multi-site/workflow-spec.md (STRUCTURE-APPROVED) and future campaign assets.
 - tools: scripts and integrations. Read before building or running automation.
 - weekly-priorities: one file per ISO week (YYYY-Www.md). Read at the start of every session.
 - work-log: one file per ISO week, same name as the priorities file. Log changes here.
