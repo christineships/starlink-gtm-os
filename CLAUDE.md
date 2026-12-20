@@ -9,6 +9,7 @@ Starlink, a division of SpaceX, sells satellite internet kits and Business plans
 - context/messaging: approved messages, tone, proof points. Read before drafting any copy.
 - context/brand-kit: logos, colors, fonts, style notes. Read before producing anything visual.
 - context/docs/research: raw research and source material. Read when you need a fact or its source.
+- context/docs/gtm-system.md: outbound GTM system end to end (signals to CRM to weekly loop). Read before building or changing any workflow.
 - knowledge-base/playbooks: repeatable how-to processes. Read before running a recurring task.
 - knowledge-base/learnings: what worked and what did not. Read before planning new experiments.
 - meetings: notes and decisions from meetings. Read when picking up prior conversations.
@@ -54,4 +55,4 @@ Starlink, a division of SpaceX, sells satellite internet kits and Business plans
 - tools/rex: unofficial Python client for Clay's internal API, used by the Clay skills
 - tools/agent-browser: browser automation CLI for Claude Code
 - tools/crawl4ai: local web crawler for research
-- Sending tools: TBD
+- Smartlead: outbound email sending; LinkedIn outreach runs alongside (no LinkedIn tool chosen yet)
